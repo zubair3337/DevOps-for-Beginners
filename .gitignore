@@ -1,0 +1,14 @@
+# Exclude Terraform file containing AWS credentials
+/Terraform/modules/main.tf
+
+# Terraform sensitive files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Credentials
+.env
+*.pem
+*.key
